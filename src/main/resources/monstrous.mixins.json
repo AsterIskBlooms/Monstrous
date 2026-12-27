@@ -1,0 +1,32 @@
+{
+  "required": true,
+  "package": "team.lookingglass.monstrous.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "LivingEntityMixin",
+    "MobMixin",
+    "enderman.EndermanMixin",
+    "monster.CreeperMixin",
+    "monster.SkeletonFiringMixin",
+    "monster.SkeletonMixin",
+    "monster.SlimeMixin",
+    "monster.WitherSkeletonMixin",
+    "monster.ZombieMixin",
+    "spider.EntityTypeAccessor",
+    "spider.SpiderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "enderman.CarriedBlockLayerMixin",
+    "enderman.EndermanModelMixin",
+    "spider.CrawlerRendererMixin",
+    "spider.CrawlerRenderStateMixin",
+    "spider.SpiderModelMixin",
+    "spider.SpiderRendererMixin"
+  ]
+}

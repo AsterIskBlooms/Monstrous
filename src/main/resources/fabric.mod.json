@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "monstrous",
+  "version": "${version}",
+  "name": "Monstrous",
+  "description": "Making Monsters More Malicious",
+  "authors": [
+    "Team LookingGlass"
+  ],
+  "contact": {
+    "homepage": "",
+    "sources": "",
+    "repo": "https://github.com/brews/Monstrous"
+  },
+  "license": "LGPL-3.0-only",
+  "icon": "assets/monstrous/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "team.lookingglass.monstrous.Monstrous"
+    ],
+    "client": [
+      "team.lookingglass.monstrous.MonstrousClient"
+    ]
+  },
+  "mixins": [
+    "monstrous.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.4-",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
