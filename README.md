@@ -1,0 +1,3 @@
+# Monstrous
+## The dark is to be feared again...
+Monstrous is a mod that makes monsters more unique by giving them specialized behaviors that make them feel smarter, more interesting, and much, much more difficult to deal with.
