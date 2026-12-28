@@ -1,4 +1,4 @@
-package team.lookingglass.monstrous.goal;
+package team.lookingglass.monstrous.behavior.zombie.goal;
 
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.entity.LivingEntity;

@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
-import team.lookingglass.monstrous.render.spider.Crawler;
+import team.lookingglass.monstrous.behavior.spider.render.Crawler;
 
 @Mixin(SpiderModel.class)
 public abstract class SpiderModelMixin {

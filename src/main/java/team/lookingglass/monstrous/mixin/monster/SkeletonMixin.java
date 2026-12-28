@@ -21,7 +21,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.ModifyConstant;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
-import team.lookingglass.monstrous.goal.RepositionGoal;
+import team.lookingglass.monstrous.behavior.skeleton.goal.RepositionGoal;
 
 @SuppressWarnings("ConstantConditions")
 @Mixin(AbstractSkeleton.class)

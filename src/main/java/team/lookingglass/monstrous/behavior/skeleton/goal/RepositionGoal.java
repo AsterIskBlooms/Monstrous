@@ -1,4 +1,4 @@
-package team.lookingglass.monstrous.goal;
+package team.lookingglass.monstrous.behavior.skeleton.goal;
 
 import java.util.EnumSet;
 import net.minecraft.world.entity.LivingEntity;
