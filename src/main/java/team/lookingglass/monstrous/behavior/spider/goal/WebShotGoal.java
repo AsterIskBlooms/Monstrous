@@ -1,4 +1,4 @@
-package team.lookingglass.monstrous.goal.spider;
+package team.lookingglass.monstrous.behavior.spider.goal;
 
 import java.util.EnumSet;
 import net.minecraft.core.BlockPos;
@@ -13,8 +13,9 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ItemStackTemplate;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.Vec3;
-import team.lookingglass.monstrous.render.spider.WebAiming;
+import team.lookingglass.monstrous.behavior.spider.render.WebAiming;
 
 public class WebShotGoal extends Goal {
     private final Mob mob;
@@ -106,8 +107,10 @@ public class WebShotGoal extends Goal {
     }
 
     private void placeWeb(ServerLevel level, BlockPos pos) {
-        if (!level.getBlockState(pos).isAir()) return;
-        level.setBlockAndUpdate(pos, Blocks.COBWEB.defaultBlockState());
+        BlockState state = level.getBlockState(pos);
+        if (state.canBeReplaced() && state.getFluidState().isEmpty()) {
+            level.setBlockAndUpdate(pos, Blocks.COBWEB.defaultBlockState());
+        }
     }
 
     private void spawnTrail(ServerLevel level, Vec3 from, Vec3 to) {

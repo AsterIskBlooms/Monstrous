@@ -1,7 +1,5 @@
-package team.lookingglass.monstrous.render;
+package team.lookingglass.monstrous.behavior.enderman.render;
 
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.minecraft.client.renderer.entity.state.EndermanRenderState;
 import net.minecraft.util.Mth;
 

@@ -1,5 +1,5 @@
 
-package team.lookingglass.monstrous.goal;
+package team.lookingglass.monstrous.behavior;
 
 import java.util.EnumSet;
 import net.minecraft.world.entity.Mob;

@@ -1,4 +1,4 @@
-package team.lookingglass.monstrous.goal;
+package team.lookingglass.monstrous.behavior.enderman.goal;
 
 import java.util.EnumSet;
 import java.util.Set;
