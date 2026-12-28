@@ -19,7 +19,6 @@ Skeletons now have a fleeing behavior when hit and can shoot arrows from up to 3
 
 ## Spiders
 Spiders now accurately crawl on walls and ceilings, with pathfinding that allows them to reach you from (almost) anywhere. Regular spiders (not cave spiders) will also fire webs at players occasionally to trap them, making them a supportive unit in hordes.
-_~~Still has quite a few kinks...~~_
 
 ![Spiders clinging to the varying surfaces of a cave.](https://cdn.modrinth.com/data/yohYcxTp/images/39ff9e9f9a856b6ee9ac721e734970f3738fa794.png)
 
