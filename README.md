@@ -24,3 +24,5 @@ Spiders now accurately crawl on walls and ceilings, with pathfinding that allows
 
 ## Endermen
 Endermen now have a stronger, coordinated attack, can fake attacks to confuse the player, and pick up blocks to slam onto players to deal extra damage.
+
+![Enderman holding a block above his head, ready to attack.](https://cdn.modrinth.com/data/yohYcxTp/images/e66321af7b2ad625820bd5a4c41d6bb4ffdcc093.png)
